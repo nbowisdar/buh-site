@@ -29,8 +29,8 @@ export function FeedbackList() {
 	const displayedComments = filteredComments.slice(0, limit)
 
 	return (
-		<div className="bg-card border border-border rounded-lg overflow-hidden">
-			<div className="p-6 bg-primary/5 border-b border-border flex flex-col md:flex-row justify-between items-center gap-4">
+		<div className="bg-white border-0 rounded-lg overflow-hidden shadow-md">
+			<div className="p-6 bg-primary/10 border-b border-primary/10 flex flex-col md:flex-row justify-between items-center gap-4">
 				<h2 className="text-xl font-semibold text-foreground">Всього відгуків: {comments.length}</h2>
 				<div className="relative w-full md:w-64">
 					<div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
@@ -48,7 +48,7 @@ export function FeedbackList() {
 
 			<div className="overflow-x-auto">
 				<table className="w-full">
-					<thead className="bg-primary/10 border-b border-border">
+					<thead className="bg-primary/10 border-b border-primary/10">
 						<tr>
 							<th className="px-6 py-3 text-left text-sm font-semibold text-foreground">Ім'я</th>
 							<th className="px-6 py-3 text-left text-sm font-semibold text-foreground">Компанія</th>
@@ -90,7 +90,7 @@ export function FeedbackList() {
 				</table>
 			</div>
 			{filteredComments.length > limit && (
-				<div className="p-4 text-center border-t border-border">
+				<div className="p-4 text-center border-t border-primary/10">
 					<button
 						onClick={() => setLimit((prev) => prev + 10)}
 						className="text-primary hover:text-primary/80 font-semibold transition"

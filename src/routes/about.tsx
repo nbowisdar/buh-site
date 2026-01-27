@@ -11,7 +11,7 @@ function RouteComponent() {
 			<div className="min-h-screen bg-background">
 				<div className="min-h-screen bg-background">
 					<div className="max-w-6xl mx-auto px-4 py-20">
-						<h1 className="text-5xl font-bold  mb-8 text-balance">Про нас</h1>
+						<h1 className="text-5xl font-bold text-primary mb-8 text-balance">Про нас</h1>
 
 						<div className="mb-12 rounded-lg overflow-hidden shadow-xl">
 							<img
@@ -23,7 +23,7 @@ function RouteComponent() {
 
 						<div className="grid md:grid-cols-2 gap-12 mb-16">
 							<div>
-								<h2 className="text-2xl font-semibold  mb-4">Наша історія</h2>
+								<h2 className="text-2xl font-semibold text-primary mb-4">Наша історія</h2>
 								<p className="text-lg text-foreground/80 leading-relaxed mb-4">
 									З 2010 року ми надаємо комплексні облікові та бухгалтерські послуги компаніям різних розмірів. Наша команда
 									складається з висококваліфікованих фахівців, які мають глибокі знання у галузі бухгалтерії та оподаткування.
@@ -33,42 +33,42 @@ function RouteComponent() {
 									вашому бізнесу зростати й розвиватися, забезпечивши якісну фінансову аналітику та консультації.
 								</p>
 							</div>
-							<div className="bg-muted rounded-lg p-8">
-								<h2 className="text-2xl font-semibold  mb-6">Наші цінності</h2>
+							<div className="bg-white rounded-lg p-8 shadow-md">
+								<h2 className="text-2xl font-semibold text-primary mb-6">Наші цінності</h2>
 								<ul className="space-y-4 text-lg">
 									<li className="flex items-start gap-3">
-										<span className=" font-bold mt-1">✓</span>
+										<span className="text-accent font-bold mt-1">✓</span>
 										<span>Професіоналізм та експертиза</span>
 									</li>
 									<li className="flex items-start gap-3">
-										<span className=" font-bold mt-1">✓</span>
+										<span className="text-accent font-bold mt-1">✓</span>
 										<span>Надійність і чесність</span>
 									</li>
 									<li className="flex items-start gap-3">
-										<span className=" font-bold mt-1">✓</span>
+										<span className="text-accent font-bold mt-1">✓</span>
 										<span>Інноваційні рішення</span>
 									</li>
 									<li className="flex items-start gap-3">
-										<span className=" font-bold mt-1">✓</span>
+										<span className="text-accent font-bold mt-1">✓</span>
 										<span>Індивідуальний підхід</span>
 									</li>
 								</ul>
 							</div>
 						</div>
 
-						<div className="bg-[rgb(0,162,224)]/10 rounded-lg p-8 border border-[rgb(0,162,224)]/20">
-							<h2 className="text-2xl font-semibold  mb-6">Статистика</h2>
+						<div className="bg-primary/10 rounded-lg p-8 border border-primary/20">
+							<h2 className="text-2xl font-semibold text-primary mb-6">Статистика</h2>
 							<div className="grid md:grid-cols-3 gap-8">
 								<div className="text-center">
-									<div className="text-4xl font-bold  mb-2">500+</div>
+									<div className="text-4xl font-bold text-primary mb-2">500+</div>
 									<p className="text-foreground/70">Задоволених клієнтів</p>
 								</div>
 								<div className="text-center">
-									<div className="text-4xl font-bold  mb-2">15+</div>
+									<div className="text-4xl font-bold text-primary mb-2">15+</div>
 									<p className="text-foreground/70">Років досвіду</p>
 								</div>
 								<div className="text-center">
-									<div className="text-4xl font-bold  mb-2">100%</div>
+									<div className="text-4xl font-bold text-primary mb-2">100%</div>
 									<p className="text-foreground/70">Якість обслуговування</p>
 								</div>
 							</div>

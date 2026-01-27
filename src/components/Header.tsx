@@ -1,7 +1,6 @@
 import { Link } from "@tanstack/react-router"
 import { Image } from "@unpic/react"
 import { useEffect, useState } from "react"
-import ThemeSwitcher from "./mode-toggle"
 
 export default function Header() {
 	const [isOpen, setIsOpen] = useState(false)
@@ -70,9 +69,7 @@ export default function Header() {
 							Контакти
 						</Link>
 					</li>
-					<li className="flex items-center">
-						<ThemeSwitcher />
-					</li>
+					
 				</ul>
 			</div>
 		</nav>

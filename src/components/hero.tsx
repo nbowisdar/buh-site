@@ -1,16 +1,17 @@
 import { Link } from "@tanstack/react-router"
 import { Image } from "@unpic/react"
 
+
 export default function Hero() {
 	return (
-		<section className="bg-linear-to-b from-primary/10 to-background py-24">
+		<section className="bg-gradient-to-b from-primary via-primary/80 to-primary/50 py-24">
 			<div className="max-w-6xl mx-auto px-4">
 				<div className="grid md:grid-cols-2 gap-15 items-center">
 					<div>
-						<h1 className="text-5xl md:text-6xl font-bold text-primary mb-6 text-balance">
+						<h1 className="text-5xl md:text-6xl font-bold text-white mb-6 text-balance">
 							Професійні облікові послуги для вашого бізнесу
 						</h1>
-						<p className="text-xl text-foreground/70 mb-8 leading-relaxed">
+						<p className="text-xl text-white/80 mb-8 leading-relaxed">
 							Комплексне бухгалтерське обслуговування, податкове консультування та фінансовий аналіз. Допомагаємо компаніям
 							розвиватися з 2010 року.
 						</p>
@@ -21,20 +22,20 @@ export default function Hero() {
 								</button>
 							</Link>
 							<Link to="/about">
-								<button className="border-2 border-primary text-primary px-8 py-3 rounded-lg font-semibold hover:bg-primary/5 transition">
+								<button className="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition">
 									Дізнатися більше
 								</button>
 							</Link>
 						</div>
 					</div>
 
-					<div className="relative rounded-lg overflow-hidden shadow-xl scale-110 md:scale-125 m-3">
+					<div className="relative flex items-center justify-center">
 						<Image
-							src="https://dsit.pro/wp-content/uploads/2024/11/zrazok6-1-1024x683.jpg"
+							src="/graph.png"
 							alt="Професійна команда бухгалтерів"
 							width={800}
 							height={500}
-							className="object-cover w-full h-full"
+							className="object-cover w-full h-full rounded-4xl shadow-xl"
 						/>
 					</div>
 				</div>

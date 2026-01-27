@@ -99,8 +99,8 @@ export function PricingManager() {
 				<div className="bg-green-50 border border-green-200 text-green-800 px-4 py-3 rounded-md mb-6">{deleteMessage}</div>
 			)}
 
-			<div className="bg-card border border-border rounded-lg overflow-hidden mb-6">
-				<div className="p-6 bg-primary/5 border-b border-border flex justify-between items-center">
+			<div className="bg-white border-0 rounded-lg overflow-hidden mb-6 shadow-md">
+				<div className="p-6 bg-primary/10 border-b border-primary/10 flex justify-between items-center">
 					<h2 className="text-xl font-semibold text-foreground">Керування таблицями цін</h2>
 					<button
 						onClick={() => setShowTableForm(true)}
@@ -112,7 +112,7 @@ export function PricingManager() {
 			</div>
 
 			{showTableForm && (
-				<div className="bg-card border border-border rounded-lg p-6 mb-6">
+				<div className="bg-white border-0 rounded-lg p-6 mb-6 shadow-md">
 					<h3 className="text-lg font-semibold text-foreground mb-4">{editingTable ? "Редагувати таблицю" : "Нова таблиця"}</h3>
 
 					<div className="space-y-4">
@@ -196,8 +196,8 @@ export function PricingManager() {
 			<div className="space-y-4">
 				{pricingTables.length > 0 ? (
 					pricingTables.map((table) => (
-						<div key={table.id} className="bg-card border border-border rounded-lg overflow-hidden">
-							<div className="p-4 bg-primary/5 border-b border-border flex justify-between items-center">
+						<div key={table.id} className="bg-white border-0 rounded-lg overflow-hidden shadow-md">
+							<div className="p-4 bg-primary/10 border-b border-primary/10 flex justify-between items-center">
 								<h3 className="text-lg font-semibold text-foreground">{table.title}</h3>
 								<div className="flex gap-2">
 									<button
@@ -217,14 +217,14 @@ export function PricingManager() {
 							<div className="p-4">
 								<table className="w-full">
 									<thead>
-										<tr className="border-b border-border">
+										<tr className="border-b border-primary/20">
 											<th className="text-left py-2 text-sm font-semibold text-foreground/70">Послуга</th>
 											<th className="text-right py-2 text-sm font-semibold text-foreground/70">Ціна</th>
 										</tr>
 									</thead>
 									<tbody>
 										{table.services?.map((service, idx) => (
-											<tr key={idx} className="border-b border-border/50">
+											<tr key={idx} className="border-b border-primary/10">
 												<td className="py-2 text-sm text-foreground">{service.name}</td>
 												<td className="py-2 text-sm text-right font-semibold text-primary">{service.price}</td>
 											</tr>
@@ -235,7 +235,7 @@ export function PricingManager() {
 						</div>
 					))
 				) : (
-					<div className="bg-card border border-border rounded-lg p-8 text-center text-foreground/60">
+					<div className="bg-white border-0 rounded-lg p-8 text-center text-foreground/60 shadow-md">
 						Немає таблиць для відображення. Створіть нову таблицю натиснувши кнопку вище.
 					</div>
 				)}

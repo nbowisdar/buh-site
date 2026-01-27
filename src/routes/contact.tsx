@@ -13,9 +13,9 @@ function RouteComponent() {
 				<p className="text-xl text-foreground/70 mb-12">Готові допомогти вашому бізнесу. Заповніть форму нижче!</p>
 
 				<div className="grid md:grid-cols-3 gap-8 mb-16">
-					<div className="bg-card border border-border rounded-lg p-8 text-center">
+					<div className="bg-white border-0 rounded-lg p-8 text-center shadow-md">
 						<div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
-							<span className="text-primary-foreground text-xl">📍</span>
+							<span className="text-white text-xl">📍</span>
 						</div>
 						<h3 className="text-lg font-semibold text-primary mb-2">Адреса</h3>
 						<p className="text-foreground/70">
@@ -26,9 +26,9 @@ function RouteComponent() {
 						</p>
 					</div>
 
-					<div className="bg-card border border-border rounded-lg p-8 text-center">
+					<div className="bg-white border-0 rounded-lg p-8 text-center shadow-md">
 						<div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
-							<span className="text-primary-foreground text-xl">📞</span>
+							<span className="text-white text-xl">📞</span>
 						</div>
 						<h3 className="text-lg font-semibold text-primary mb-2">Телефон</h3>
 						<p className="text-foreground/70">
@@ -40,9 +40,9 @@ function RouteComponent() {
 						</p>
 					</div>
 
-					<div className="bg-card border border-border rounded-lg p-8 text-center">
+					<div className="bg-white border-0 rounded-lg p-8 text-center shadow-md">
 						<div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
-							<span className="text-primary-foreground text-xl">✉️</span>
+							<span className="text-white text-xl">✉️</span>
 						</div>
 						<h3 className="text-lg font-semibold text-primary mb-2">Електронна пошта</h3>
 						<p className="text-foreground/70">

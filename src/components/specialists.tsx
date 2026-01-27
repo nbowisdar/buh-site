@@ -30,7 +30,7 @@ const specialists = [
 
 export default function Specialists() {
 	return (
-		<section className="py-20 bg-muted/30">
+		<section className="py-20 bg-background">
 			<div className="max-w-6xl mx-auto px-4">
 				<div className="text-center mb-16">
 					<h2 className="text-4xl font-bold text-primary mb-4 text-balance">Наші спеціалісти</h2>
@@ -41,11 +41,8 @@ export default function Specialists() {
 
 				<div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 					{specialists.map((specialist) => (
-						<div
-							key={specialist.id}
-							className="bg-background rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow"
-						>
-							<div className="relative h-64 bg-muted">
+						<div key={specialist.id} className="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+							<div className="relative h-64 bg-primary/10">
 								<Image
 									src={specialist.photo || "/placeholder.svg"}
 									alt={specialist.name}
@@ -59,17 +56,6 @@ export default function Specialists() {
 								<h3 className="text-xl font-bold text-primary mb-1">{specialist.name}</h3>
 								<p className="text-accent font-semibold mb-3">{specialist.position}</p>
 								<p className="text-foreground/70 text-sm leading-relaxed mb-4">{specialist.experience}</p>
-
-								<button
-									className="flex items-center gap-2 text-accent hover:text-accent/80 transition-colors font-medium text-sm"
-									onClick={() => {
-										const modal = document.getElementById(`diploma-${specialist.id}`)
-										if (modal) modal.classList.remove("hidden")
-									}}
-								>
-									<Award className="w-4 h-4" />
-									Переглянути диплом
-								</button>
 							</div>
 
 							{/* Diploma Modal */}

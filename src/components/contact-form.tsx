@@ -49,7 +49,7 @@ export default function ContactForm() {
 
 	if (hasSubmitted) {
 		return (
-			<div className="bg-card border border-border rounded-lg p-12 text-center">
+			<div className="bg-white border-0 rounded-lg p-12 text-center shadow-md">
 				<h2 className="text-3xl font-bold text-primary mb-4">Заявку вже надіслано</h2>
 				<p className="text-foreground text-lg">
 					Ви вже надсилали форму. Ми отримали ваші дані і зв'яжемося з вами найближчим часом.
@@ -59,7 +59,7 @@ export default function ContactForm() {
 	}
 
 	return (
-		<div className="bg-card border border-border rounded-lg p-12">
+		<div className="bg-white border-0 rounded-lg p-12 shadow-md">
 			<h2 className="text-3xl font-bold text-primary mb-8">Форма зв'язку</h2>
 
 			{submitted && (

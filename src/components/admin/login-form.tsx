@@ -24,7 +24,7 @@ export function LoginForm({ onLogin }: LoginFormProps) {
 
 	return (
 		<div className="max-w-md mx-auto">
-			<div className="bg-card border border-border rounded-lg p-8">
+			<div className="bg-white border-0 rounded-lg p-8 shadow-md">
 				<h1 className="text-3xl font-bold text-primary mb-8">Адміністратор панель</h1>
 				<form onSubmit={handleSubmit} className="space-y-4">
 					<div>

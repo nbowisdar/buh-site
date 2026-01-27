@@ -36,7 +36,7 @@ export function FeedbackLinks() {
 	}
 
 	return (
-		<div className="bg-card border border-border rounded-lg p-6 mb-8">
+		<div className="bg-white border-0 rounded-lg p-6 mb-8 shadow-md">
 			<div className="flex justify-between items-center mb-4">
 				<h2 className="text-lg font-semibold text-foreground">Керування відгуками</h2>
 				<div className="flex gap-2">
@@ -60,7 +60,7 @@ export function FeedbackLinks() {
 			{feedbackLinks.length > 0 && (
 				<div className="space-y-2">
 					{feedbackLinks.map((link) => (
-						<div key={link.id} className="flex items-center justify-between bg-background border border-border rounded p-3">
+						<div key={link.id} className="flex items-center justify-between bg-primary/5 border border-primary/10 rounded p-3">
 							<div className="flex-1">
 								<p className="text-sm text-foreground font-mono break-all">
 									{`${typeof window !== "undefined" ? window.location.origin : ""}/feedback/${link.token}`}

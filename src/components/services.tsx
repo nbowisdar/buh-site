@@ -33,20 +33,25 @@ export default function Services() {
   ]
 
   return (
-    <section className="py-24 bg-background">
-      <div className="max-w-6xl mx-auto px-4">
-        <h2 className="text-4xl font-bold text-primary mb-16 text-center">Наші послуги</h2>
-        
-        <div className="grid md:grid-cols-3 gap-8">
-          {services.map((service, i) => (
-            <div key={i} className="bg-card border border-border rounded-lg p-8 hover:shadow-lg hover:border-accent transition">
-              <div className="text-5xl mb-4">{service.icon}</div>
-              <h3 className="text-xl font-semibold text-primary mb-3">{service.title}</h3>
-              <p className="text-foreground/70 leading-relaxed">{service.description}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
+		<section className="py-24 bg-background">
+			<div className="max-w-6xl mx-auto px-4">
+				<h2 className="text-4xl font-bold text-primary mb-16 text-center">Наші послуги</h2>
+
+				<div className="grid md:grid-cols-3 gap-8">
+					{services.map((service, i) => (
+						<div
+							key={i}
+							className="bg-white border-0 rounded-xl p-8 transition 
+             shadow-[0_4px_20px_rgba(59,130,246,0.35)] 
+             hover:shadow-[0_6px_30px_rgba(59,130,246,0.5)]"
+						>
+							<div className="text-5xl mb-4 text-accent">{service.icon}</div>
+							<h3 className="text-xl font-semibold text-primary mb-3">{service.title}</h3>
+							<p className="text-foreground/70 leading-relaxed">{service.description}</p>
+						</div>
+					))}
+				</div>
+			</div>
+		</section>
+	)
 }
